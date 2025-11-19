@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/lein-maven-example.iml" filepath="$PROJECT_DIR$/lein-maven-example.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lein-project/lein-project.iml" filepath="$PROJECT_DIR$/lein-project/lein-project.iml" />
+    </modules>
+  </component>
+</project>
